@@ -1,0 +1,12 @@
+# Private input and local-only working material
+.env
+.env.*
+*.zip
+*.hwp
+*.hwpx
+*.pdf
+*.docx
+*.pptx
+applications/
+work/
+node_modules/
